@@ -26,7 +26,7 @@ public class Message {
     private Integer id;
     
     @Column(name = "title", length = 255, nullable = false) //nullable=falseでnullを許容しない設定に
-    private Integer title;
+    private String title;
     
     @Column(name = "content", length = 255, nullable = false)
     private String content;
@@ -45,13 +45,14 @@ public class Message {
         this.id = id;
     }
 
-    public Integer getTitle() {
+    public String getTitle() {
         return title;
     }
 
-    public void setTitle(Integer title) {
+    public void setTitle(String title) {
         this.title = title;
     }
+
 
     public String getContent() {
         return content;
