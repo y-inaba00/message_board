@@ -16,7 +16,12 @@ import jakarta.persistence.Table;
     @NamedQuery(
         name = "getAllMessages",
         query = "SELECT m FROM Message AS m ORDER BY m.id DESC"
-    )
+    ),
+    //データベースにメッセージデータが何件入っているか
+    @NamedQuery(
+        name = "getMessagesCount",
+        query = "SELECT COUNT(m) FROM Message AS m"
+            )
 })
 @Table(name = "messages")
 public class Message {
